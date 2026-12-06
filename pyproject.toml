@@ -1,0 +1,11 @@
+[project]
+name = "supercharger-trip-planner"
+version = "0.1.0"
+description = "EV road-trip charging planner with cold-weather, speed and charging-curve modeling for Tesla cars"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lowe Malone"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
